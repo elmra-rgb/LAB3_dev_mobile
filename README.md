@@ -6,7 +6,7 @@ Une application Android à deux écrans permettant de saisir des informations pe
 
 | Écran Formulaire | Écran Récapitulatif |
 |------------------|---------------------|
-| <img src="screenshots/form.png" width="300"> | <img src="screenshots/recap.png" width="300"> |
+| <img src="screenshots/from.png" width="300"> | <img src="screenshots/recap.png" width="300"> |
 
 ## Fonctionnalités
 
